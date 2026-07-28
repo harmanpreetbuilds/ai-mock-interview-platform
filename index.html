@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Mock Interview Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<div><strong>AI Mock Interview</strong></div>
+<div>
+<a href="#hero">Overview</a>
+<a href="#features">Features</a>
+<a href="#tech-stack">Tech Stack</a>
+<a href="#metrics">Metrics</a>
+<a class="btn" href="#">View Live Project</a>
+</div>
+</nav>
+
+<section class="hero" id="hero">
+
+    <div>
+
+        <span class="badge">★★★★★ 5.0 Rating</span>
+
+        <h1>Master Tech Interviews with AI</h1>
+
+        <p>
+        Real-time AI voice feedback, realistic interview simulations,
+        role-specific questions, and actionable performance scoring.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="btn" href="#">
+                Live Demo
+            </a>
+
+           <a
+class="btn secondary"
+href="https://github.com/harmanpreetbuilds/ai-mock-interview-platform"
+target="_blank">
+GitHub Code
+</a>
+
+        </div>
+
+    </div>   
+    <div class="card">
+
+        <h2>Live Interview Demo</h2>
+
+        <p>
+            <strong>Question</strong><br>
+            Explain the difference between REST and GraphQL.
+        </p>
+
+        <br>
+
+        <div class="wave"></div>
+
+        <br>
+
+        <p><strong>AI Feedback</strong></p>
+
+        <ul>
+            <li>Confidence: 9.3/10</li>
+            <li>Technical Accuracy: 9.6/10</li>
+            <li>Communication: 8.9/10</li>
+            <li>Vocabulary: Excellent</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- Continue with Features, Workflow, Architecture, Tech Stack, Metrics,
+Screenshots, Code Showcase, Roadmap and Footer -->
+
+<!--HERO SECTION__FEATURES-->
+<section id="features">
+
+<h2 class="section-title">Core Features</h2>
+
+<div class="grid">
+
+<div class="feature">
+<h3>🎯 Role Specific Questions</h3>
+<p>Generate interview questions based on role, experience level and job description.</p>
+</div>
+
+<div class="feature">
+<h3>🎤 Voice Analysis</h3>
+<p>Speech-to-text conversion with confidence, tone and pacing analysis.</p>
+</div>
+
+<div class="feature">
+<h3>📊 AI Scoring</h3>
+<p>Receive detailed scores, strengths, weaknesses and personalized improvements.</p>
+</div>
+
+<div class="feature">
+<h3>📹 Interview Simulation</h3>
+<p>Practice realistic interviews with webcam and timer support.</p>
+</div>
+
+</div>
+
+</section>
+
+<!--WORKFLOW-->
+
+<section>
+
+<h2 class="section-title">Interview Workflow</h2>
+
+<div class="grid">
+
+<div class="feature">📄 Upload Resume</div>
+
+<div class="feature">🤖 AI Generates Questions</div>
+
+<div class="feature">🎙️ Speak Your Answer</div>
+
+<div class="feature">📝 Speech → Text</div>
+
+<div class="feature">🧠 Gemini AI Evaluation</div>
+
+<div class="feature">⭐ Score & Feedback</div>
+
+</div>
+
+</section>
+<!--ARCHITECTURE-->
+
+<section>
+
+<h2 class="section-title">Architecture</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Frontend</h3>
+
+React<br>
+
+Next.js<br>
+
+Tailwind CSS
+
+</div>
+
+<div class="feature">
+
+<h3>API Layer</h3>
+
+REST APIs
+
+</div>
+
+<div class="feature">
+
+<h3>AI Engine</h3>
+
+Google Gemini API
+
+</div>
+
+<div class="feature">
+
+<h3>Database</h3>
+
+PostgreSQL
+
+</div>
+
+</div>
+
+</section>
+<!--TECH STACK-->
+<section id="tech-stack">
+<h2 class="section-title">Tech Stack</h2>
+
+<div class="grid">
+
+<div class="feature">⚛ React</div>
+
+<div class="feature">▲ Next.js</div>
+
+<div class="feature">🎨 Tailwind CSS</div>
+
+<div class="feature">🤖 Gemini API</div>
+
+<div class="feature">🗄 PostgreSQL</div>
+
+<div class="feature">🔐 Clerk Authentication</div>
+
+</div>
+
+</section>
+<!--METRICS-->
+<section id="metrics">
+
+<h2 class="section-title">Project Impact</h2>
+
+<div class="metrics">
+
+<div class="metric">
+
+<h1 class="counter" data-target="95">0</h1>
+
+<p>AI Feedback Accuracy</p>
+
+</div>
+
+<div class="metric">
+
+<h1 class="counter" data-target="500">0</h1>
+
+<p>Practice Interviews</p>
+
+</div>
+
+<div class="metric">
+
+<h1>&lt;2s</h1>
+
+<p>Average Response Time</p>
+
+</div>
+
+<div class="metric">
+
+<h1>4.9★</h1>
+
+<p>User Rating</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--SCREENSHOTS-->
+<section>
+
+<h2 class="section-title">Screenshots</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<img src="screenshots/dashboard.png" width="100%">
+
+</div>
+
+<div class="feature">
+
+<img src="screenshots/interview.png" width="100%">
+
+</div>
+
+<div class="feature">
+
+<img src="screenshots/report.png" width="100%">
+
+</div>
+
+</div>
+
+</section>
+<!--CODE SNIPPET-->
+<section>
+
+<h2 class="section-title">Gemini Integration</h2>
+
+<div class="card">
+
+<pre>
+<code>
+const feedback = await gemini.generateContent({
+
+role,
+
+experience,
+
+transcript,
+
+jobDescription
+
+});
+</code>
+</pre>
+
+</div>
+
+</section>
+<!--FUTURE ROADMAP-->
+<section>
+
+<h2 class="section-title">Future Improvements</h2>
+
+<div class="grid">
+
+<div class="feature">✅ Video Interview</div>
+
+<div class="feature">✅ Resume Matching</div>
+
+<div class="feature">✅ ATS Score</div>
+
+<div class="feature">✅ AI Career Coach</div>
+
+</div>
+
+</section>
+<!--FOOTER-->
+<footer>
+
+<h2>Created by Harmanpreet Kaur</h2>
+
+<p>Full Stack Developer • AI Enthusiast • Open Source Learner</p>
+
+<div class="footer-links">
+
+<a href="#">GitHub</a>
+
+<a href="#">LinkedIn</a>
+
+<a href="#">Resume</a>
+
+<a href="#">Email</a>
+
+</div>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
